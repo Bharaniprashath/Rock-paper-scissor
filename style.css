@@ -1,0 +1,55 @@
+body{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, 'sans-seriff';
+    font-weight: bold;
+    gap: 25px;
+}
+h1{
+    font-size: 2.5rem;
+}
+.choices{
+    margin-bottom: 20px;
+}
+.choices button{
+    font-size: 5rem;
+    border-radius: 50%;
+    margin: 10px;
+    background-color:skyblue;
+    transition: background-color 0.5s ease;
+}
+.choices button:hover{
+    background-color:rgb(7, 156, 231);
+
+}
+#playerChoiceDisplay{
+    font-size:2rem;
+    margin: 0;
+}
+#computerChoiceDisplay{
+    font-size:2rem;
+    margin: 0;
+}
+#resultDisplay{
+    background-color:rgb(241, 243, 247);
+    margin: 0;
+    font-size:5rem;
+    border-radius: 30px;
+    padding: 20px;
+}
+#playerScore{
+    font-size: 1.5rem;
+    margin: 0;
+}
+#computerScore{
+    font-size: 1.5rem;
+    margin: 0;
+}
+.greenText, #playerScore{
+    color: rgb(6, 231, 33);
+}
+.redText, #computerScore{
+    color: red;
+}
